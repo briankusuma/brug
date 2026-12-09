@@ -1,0 +1,15 @@
+.privacy { overflow: hidden; background: #fff; }
+.privacy__inner { position: relative; z-index: 1; display: flex; align-items: center; gap: 80px; }
+.privacy__copy { flex: 1; display: flex; flex-direction: column; gap: 40px; }
+.points { display: flex; flex-direction: column; gap: 24px; }
+.point { display: flex; gap: 14px; align-items: flex-start; }
+.point__check {
+  display: grid; place-items: center; flex-shrink: 0;
+  width: 24px; height: 24px; border-radius: 12px; background: var(--gradient-green);
+}
+.point__title { font-size: 20px; font-weight: 700; color: #000; }
+.point__text { max-width: 427px; margin-top: 4px; color: #16110e; }
+
+@media (max-width: 1024px) {
+  .privacy__inner { flex-direction: column; align-items: stretch; gap: 56px; }
+}

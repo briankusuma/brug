@@ -1,0 +1,13 @@
+.final-cta { padding-block: 40px; background: #fff; }
+.cta-panel {
+  position: relative; overflow: hidden; isolation: isolate;
+  display: flex; flex-direction: column; align-items: center; gap: 28px;
+  padding: clamp(56px, 6.7vw, 96px) clamp(24px, 5.5vw, 80px);
+  background: var(--color-black); border-radius: var(--radius-lg); text-align: center;
+}
+.cta-panel > :not(.glow) { position: relative; z-index: 1; }
+.cta-panel__logo { width: 60px; height: 60px; border-radius: 17px; }
+.cta-panel__title { color: #fff; }
+.cta-panel__lead { font-size: clamp(17px, 1.4vw, 20px); color: rgba(255, 255, 255, 0.7); }
+.cta-panel .button { margin-top: 8px; }
+.cta-panel__note { font-weight: 500; color: rgba(255, 255, 255, 0.5); }

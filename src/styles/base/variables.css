@@ -1,21 +1,35 @@
+/* Token dari Figma (web/*) */
 :root {
-  --color-bg: #0e0e0e;
-  --color-surface: #1a1a1a;
-  --color-text: #f2f2f2;
-  --color-muted: #9a9a9a;
-  --color-primary: #c8ff3d;
-  --color-border: rgba(255, 255, 255, 0.1);
+  --color-ink: #141414;
+  --color-muted: #5e5e5a;
+  --color-subtle: #8c8c86;
+  --color-line: #e8e8e2;
+  --color-line-soft: rgba(232, 232, 226, 0.5);
+  --color-card: #ffffff;
+  --color-bg: #ffffff;
+  --color-green: #677b2a;
+  --color-black: #111111;
 
-  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --color-dark-bg: #171716;
+  --color-dark-card: #1f1f1d;
+  --color-dark-line: #2e2e2b;
+  --color-dark-ink: #f5f5f2;
+  --color-dark-muted: #a3a39c;
+  --color-dark-subtle: #75756f;
 
-  --space-xs: 0.5rem;
-  --space-sm: 1rem;
-  --space-md: 2rem;
-  --space-lg: 4rem;
-  --space-xl: 8rem;
+  --gradient-green: linear-gradient(180deg, #bde14d 0%, #677b2a 94.6%);
+  --gradient-purple: linear-gradient(180deg, #c2a2fb 6.25%, #614495 100%);
 
-  --radius: 12px;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
   --container: 1200px;
-  --header-h: 72px;
+  --gutter: clamp(20px, 8.33vw, 120px);
+  --section-y: clamp(64px, 7vw, 100px);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }

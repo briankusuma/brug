@@ -1,0 +1,13 @@
+.inside__rows { display: flex; flex-direction: column; gap: 64px; margin-top: 64px; }
+.feature-row { display: grid; grid-template-columns: 1fr 1fr; align-items: center; column-gap: 80px; }
+.feature-row__visual { width: 100%; max-width: 600px; height: auto; }
+.feature-row__copy { display: flex; flex-direction: column; gap: 20px; max-width: 520px; }
+.feature-row__text { color: var(--color-muted); }
+.feature-row--reverse .feature-row__visual { order: 2; justify-self: end; }
+.feature-row--reverse .feature-row__copy { order: 1; }
+
+@media (max-width: 960px) {
+  .feature-row { grid-template-columns: 1fr; row-gap: 32px; }
+  .feature-row--reverse .feature-row__visual { order: 0; justify-self: start; }
+  .feature-row--reverse .feature-row__copy { order: 1; }
+}

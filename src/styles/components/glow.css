@@ -1,0 +1,8 @@
+/* Cahaya blur dekoratif. Posisi = kotak elips Figma + 220px blur di tiap sisi */
+.glow {
+  position: absolute; z-index: 0; pointer-events: none; user-select: none;
+  max-width: none; width: 1880px; height: 1407px;
+}
+.glow--privacy { left: 50%; bottom: -957px; transform: translateX(-50%); }
+.glow--cta { right: -360px; bottom: -998px; }
+.glow--footer { left: 50%; bottom: 143px; transform: translateX(-50%); }

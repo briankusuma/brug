@@ -1,0 +1,36 @@
+.accordion__item {
+  position: relative; overflow: hidden;
+  /* Radius tetap 24px di semua state supaya tidak ada pergeseran saat aktif.
+     Garis pemisah digambar sebagai background (inset 24px) agar tidak ikut melengkung. */
+  border-radius: var(--radius-lg);
+  background: transparent linear-gradient(var(--color-line-soft), var(--color-line-soft)) no-repeat center bottom / calc(100% - 48px) 1px;
+  transition: background-color 0.4s var(--ease), background-size 0.4s var(--ease);
+}
+.accordion__item::before {
+  /* glow ungu, muncul saat item terbuka (Corner glow · purple 1175×808) */
+  content: ''; position: absolute; z-index: 0; pointer-events: none;
+  width: 1175px; height: 808px; right: -229px; bottom: -488px;
+  background: url('../../assets/glows/glow-faq.svg') no-repeat center / 100% 100%;
+  opacity: 0; transition: opacity 0.4s;
+}
+.accordion__heading { position: relative; z-index: 1; }
+.accordion__trigger {
+  width: 100%; display: flex; align-items: center; gap: 16px; padding: 24px;
+  text-align: left; font-size: 19px; font-weight: 700; line-height: 1.4; color: var(--color-ink);
+  transition: color 0.3s, padding 0.4s var(--ease);
+}
+.accordion__trigger:focus-visible { outline: 2px solid var(--color-green); outline-offset: -2px; border-radius: var(--radius-lg); }
+.accordion__toggle {
+  margin-left: auto; flex-shrink: 0; width: 32px; height: 32px; border-radius: 16px;
+  background: #fafaf7 url('../../assets/icons/plus.svg') no-repeat center / 16px 16px;
+}
+.accordion__panel { position: relative; z-index: 1; height: 0; overflow: hidden; }
+.accordion__answer { padding: 0 24px 24px; line-height: 1.6; color: #e6e6e6; }
+
+.accordion__item--open { background-color: #000; background-size: 0 1px; }
+.accordion__item--open::before { opacity: 1; }
+.accordion__item--open .accordion__trigger { color: #fff; padding-bottom: 10px; }
+.accordion__item--open .accordion__toggle {
+  background: url('../../assets/icons/minus.svg') no-repeat center / 16px 16px, var(--gradient-green);
+}
+.accordion__item--open .accordion__panel { height: auto; }

@@ -1,2 +1,1 @@
-.section { padding-block: var(--space-xl); }
-.section__title { margin-bottom: var(--space-lg); }
+.section { position: relative; padding-block: var(--section-y); }

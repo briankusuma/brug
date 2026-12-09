@@ -1,88 +1,418 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Brug — Landing Page</title>
-  <meta name="description" content="Brug landing page" />
+  <title>Brug — Your Claude plan, now inside Figma</title>
+  <meta name="description" content="Brug is a free Figma plugin. Ask Claude in plain words and watch it build, fix and review right on your canvas using the Pro or Max plan you already pay for." />
+  <link rel="icon" type="image/svg+xml" href="/src/assets/icons/logo.svg" />
 </head>
 <body>
-  <header class="header" data-header>
-    <div class="container header__inner">
-      <a href="#" class="header__logo">Brug</a>
-      <nav class="nav">
-        <ul class="nav__list">
-          <li class="nav__item"><a href="#features" class="nav__link" data-scroll-to>Features</a></li>
-          <li class="nav__item"><a href="#showcase" class="nav__link" data-scroll-to>Showcase</a></li>
-          <li class="nav__item"><a href="#contact" class="nav__link" data-scroll-to>Contact</a></li>
-        </ul>
-      </nav>
-      <a href="#contact" class="button button--primary" data-scroll-to>Get Started</a>
+  <!-- ========== NAV ========== -->
+  <header class="nav" data-nav>
+    <div class="container nav__inner">
+      <div class="nav__left">
+        <a href="#top" class="logo" data-scroll-to aria-label="Brug home">
+          <img class="logo__mark" src="/src/assets/icons/logo.svg" width="28" height="28" alt="" />
+          <span class="logo__text">Brug</span>
+        </a>
+        <span class="nav__divider" aria-hidden="true"></span>
+        <nav class="nav__menu" id="nav-menu" aria-label="Main">
+          <ul class="nav__list">
+            <li><a href="#how-it-works" class="nav__link" data-scroll-to>How it works</a></li>
+            <li><a href="#install" class="nav__link" data-scroll-to>Install</a></li>
+            <li><a href="#privacy" class="nav__link" data-scroll-to>Privacy</a></li>
+            <li><a href="#inside-brug" class="nav__link" data-scroll-to>Inside Brug</a></li>
+            <li><a href="#faq" class="nav__link" data-scroll-to>FAQ</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="nav__right">
+        <a href="#" class="nav__version" aria-label="GitHub, version 1.0">
+          <img src="/src/assets/icons/github.svg" width="24" height="24" alt="" />
+          <span>v1.0</span>
+          <img src="/src/assets/icons/caret-down.svg" width="18" height="18" alt="" />
+        </a>
+        <a href="#" class="button button--dark button--sm">
+          <span class="button__icon button__icon--download" aria-hidden="true"><img class="button__icon-tray" src="/src/assets/icons/download-tray.svg" width="20" height="20" alt="" /><img class="button__icon-arrow" src="/src/assets/icons/download-arrow.svg" width="20" height="20" alt="" /></span>
+          Download
+        </a>
+        <button class="nav__burger" type="button" aria-label="Open menu" aria-controls="nav-menu" aria-expanded="false" data-nav-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main>
+  <main id="top">
+    <!-- ========== HERO ========== -->
     <section class="hero">
+      <img class="hero__glow" src="/src/assets/glows/glow-hero.svg" width="2406" height="1758" alt="" aria-hidden="true" />
       <div class="container hero__inner">
-        <h1 class="hero__title" data-anim="split">Build something remarkable.</h1>
-        <p class="hero__subtitle" data-anim="fade-up">Landing page starter dengan Vite, GSAP, Lenis &amp; Swiper.</p>
-        <div class="hero__actions" data-anim="fade-up">
-          <a href="#features" class="button button--primary" data-scroll-to>Explore</a>
-          <a href="#contact" class="button button--ghost" data-scroll-to>Contact</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section features" id="features">
-      <div class="container">
-        <h2 class="section__title" data-anim="fade-up">Features</h2>
-        <div class="features__grid">
-          <article class="card" data-anim="fade-up">
-            <h3 class="card__title">Smooth Scroll</h3>
-            <p class="card__text">Lenis untuk scroll yang halus.</p>
-          </article>
-          <article class="card" data-anim="fade-up">
-            <h3 class="card__title">Animations</h3>
-            <p class="card__text">GSAP + ScrollTrigger.</p>
-          </article>
-          <article class="card" data-anim="fade-up">
-            <h3 class="card__title">Sliders</h3>
-            <p class="card__text">Swiper.js yang modular.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section showcase" id="showcase">
-      <div class="container">
-        <h2 class="section__title" data-anim="fade-up">Showcase</h2>
-        <div class="slider swiper" data-slider>
-          <div class="swiper-wrapper">
-            <div class="swiper-slide slider__slide">Slide 1</div>
-            <div class="swiper-slide slider__slide">Slide 2</div>
-            <div class="swiper-slide slider__slide">Slide 3</div>
-            <div class="swiper-slide slider__slide">Slide 4</div>
+        <div class="hero__content">
+          <p class="badge" data-anim="fade-up">
+            <span class="badge__pill">Free</span>
+            <span class="badge__text">For Claude Pro &amp; Max &nbsp;·&nbsp; macOS</span>
+          </p>
+          <h1 class="heading heading--display hero__title" data-anim="split">Your Claude plan, now <br />inside Figma.</h1>
+          <p class="hero__lead" data-anim="fade-up">Brug is a free Figma plugin. Ask Claude in plain words and watch it build, fix and review right on your canvas using the Pro or Max plan you already pay for.</p>
+          <div class="hero__actions" data-anim="fade-up">
+            <a href="#" class="button button--dark button--lg">
+              <span class="button__icon button__icon--download" aria-hidden="true"><img class="button__icon-tray" src="/src/assets/icons/download-tray.svg" width="20" height="20" alt="" /><img class="button__icon-arrow" src="/src/assets/icons/download-arrow.svg" width="20" height="20" alt="" /></span>
+              Download for Mac — Free
+            </a>
           </div>
-          <div class="slider__controls">
-            <button class="slider__button slider__button--prev" aria-label="Previous">&larr;</button>
-            <div class="slider__pagination"></div>
-            <button class="slider__button slider__button--next" aria-label="Next">&rarr;</button>
+          <p class="hero__note" data-anim="fade-up">Needs Figma Desktop, Node.js 22.12+ and Claude Code signed in.</p>
+        </div>
+        <div class="hero__media" data-anim="hero-media">
+          <div class="hero__image" data-mock="hero" role="img" aria-label="Figma with the Brug plugin open, where Claude has built a weekly active users card on the canvas"></div>
+          <div class="hero__fade" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="section how" id="how-it-works">
+      <div class="container">
+        <header class="section-head section-head--center" data-anim="fade-up">
+          <p class="eyebrow"><img class="eyebrow__icon" src="/src/assets/icons/sparkle.svg" width="20" height="20" alt="" />How it works</p>
+          <h2 class="heading heading--xl">Ask. Watch. Done.</h2>
+          <p class="section-head__lead">No copy-pasting screenshots into a chat window. Claude sees what you select and works directly on the canvas.</p>
+        </header>
+        <div class="how__grid">
+          <article class="step-card" data-anim="fade-up">
+            <div class="step-card__visual mock mock--how mock--green mock--select" data-mock="how-select" role="img" aria-label="Brug composer with a Frame 12 selection chip above the input"></div>
+            <div class="step-card__body">
+              <h3 class="step-card__title">Select &amp; ask</h3>
+              <p class="step-card__text">Select a frame, then type what you want in plain words. Your selection is sent as context automatically.</p>
+            </div>
+          </article>
+          <article class="step-card" data-anim="fade-up">
+            <div class="step-card__visual mock mock--how mock--green mock--build" data-mock="how-build" role="img" aria-label="Brug chat showing Claude creating a profile card with live tool calls"></div>
+            <div class="step-card__body">
+              <h3 class="step-card__title">Claude builds on canvas</h3>
+              <p class="step-card__text">Claude reads your file, then creates and edits real layers — auto layout, styles and all. No flattened images.</p>
+            </div>
+          </article>
+          <article class="step-card" data-anim="fade-up">
+            <div class="step-card__visual mock mock--how mock--purple mock--control" data-mock="how-control" role="img" aria-label="Allow set fills? prompt with Yes, Yes to all and Always allow options"></div>
+            <div class="step-card__body">
+              <h3 class="step-card__title">Stay in control</h3>
+              <p class="step-card__text">With “Ask before edits” on, Claude asks before every change. Approve once, for the whole message, or always.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== INSTALL ========== -->
+    <section class="section install" id="install">
+      <div class="container">
+        <header class="section-head section-head--center" data-anim="fade-up">
+          <p class="eyebrow"><img class="eyebrow__icon" src="/src/assets/icons/sparkle.svg" width="20" height="20" alt="" />Install</p>
+          <h2 class="heading heading--xl">Up and running in <br />about five minutes.</h2>
+          <p class="section-head__lead">Already use Claude Code? You can skip step 2.</p>
+        </header>
+
+        <ul class="install__reqs" data-anim="fade-up">
+          <li class="chip"><img src="/src/assets/icons/dot-green.svg" width="8" height="8" alt="" />macOS</li>
+          <li class="chip"><img src="/src/assets/icons/dot-green.svg" width="8" height="8" alt="" />Figma Desktop</li>
+          <li class="chip"><img src="/src/assets/icons/dot-green.svg" width="8" height="8" alt="" />Node.js 22.12+</li>
+          <li class="chip"><img src="/src/assets/icons/dot-green.svg" width="8" height="8" alt="" />Claude Pro or Max</li>
+        </ul>
+
+        <div class="timeline" data-timeline>
+          <div class="timeline__track" aria-hidden="true">
+            <span class="timeline__line"></span>
+            <span class="timeline__progress" data-timeline-progress></span>
+            <span class="timeline__tile is-active" data-timeline-tile>01</span>
+            <span class="timeline__tile" data-timeline-tile>02</span>
+            <span class="timeline__tile" data-timeline-tile>03</span>
+            <span class="timeline__tile" data-timeline-tile>04</span>
+          </div>
+          <ol class="timeline__steps">
+            <li class="install-step is-active" data-timeline-step>
+              <h3 class="install-step__title">Get the basics</h3>
+              <p class="install-step__text">Install Node.js (LTS) and Figma Desktop.</p>
+            </li>
+            <li class="install-step" data-timeline-step>
+              <h3 class="install-step__title">Sign in to Claude</h3>
+              <p class="install-step__text">Use the same account as your Pro or Max plan.</p>
+              <code class="install-step__code">$ claude auth login</code>
+            </li>
+            <li class="install-step" data-timeline-step>
+              <h3 class="install-step__title">Run the installer</h3>
+              <p class="install-step__text">Unzip Brug and double-click Install.command.</p>
+            </li>
+            <li class="install-step" data-timeline-step>
+              <h3 class="install-step__title">Open in Figma</h3>
+              <p class="install-step__text">Plugins → Development → Import plugin from manifest, then pick manifest.json.</p>
+            </li>
+          </ol>
+        </div>
+
+        <p class="notice" data-anim="fade-up">
+          <img class="notice__icon" src="/src/assets/icons/warning.svg" width="18" height="18" alt="" />
+          macOS says the installer is from an unidentified developer? Right-click Install.command → Open.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== PRIVACY ========== -->
+    <section class="section privacy" id="privacy">
+      <img class="glow glow--privacy" src="/src/assets/glows/glow-privacy.svg" width="1880" height="1407" alt="" aria-hidden="true" />
+      <div class="container privacy__inner">
+        <div class="privacy__copy">
+          <header class="section-head" data-anim="fade-up">
+            <p class="eyebrow"><img class="eyebrow__icon" src="/src/assets/icons/sparkle.svg" width="20" height="20" alt="" />Private by design</p>
+            <h2 class="heading heading--xl">Runs on your Mac. <br />Nothing in between.</h2>
+          </header>
+          <ul class="points">
+            <li class="point" data-anim="fade-up">
+              <span class="point__check"><img src="/src/assets/icons/check.svg" width="14" height="14" alt="" /></span>
+              <div>
+                <h3 class="point__title">Your login stays yours</h3>
+                <p class="point__text">Brug uses the Claude Code login already on your Mac. It never sees, stores or sends your credentials.</p>
+              </div>
+            </li>
+            <li class="point" data-anim="fade-up">
+              <span class="point__check"><img src="/src/assets/icons/check.svg" width="14" height="14" alt="" /></span>
+              <div>
+                <h3 class="point__title">No Brug servers</h3>
+                <p class="point__text">No accounts, no cloud, no analytics on your designs. The plugin talks only to a helper on your own computer.</p>
+              </div>
+            </li>
+            <li class="point" data-anim="fade-up">
+              <span class="point__check"><img src="/src/assets/icons/check.svg" width="14" height="14" alt="" /></span>
+              <div>
+                <h3 class="point__title">You approve every edit</h3>
+                <p class="point__text">“Ask before edits” is on by default. Approve each change, the whole message, or a tool for good.</p>
+              </div>
+            </li>
+            <li class="point" data-anim="fade-up">
+              <span class="point__check"><img src="/src/assets/icons/check.svg" width="14" height="14" alt="" /></span>
+              <div>
+                <h3 class="point__title">No surprise usage</h3>
+                <p class="point__text">Each skill shows its token cost before you turn it on, so you know what every prompt spends.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="flow" data-flow aria-label="How data flows: Figma Desktop to Brug helper to Claude Code, all on your Mac, then to Anthropic">
+          <div class="flow__mac">
+            <p class="flow__label"><img src="/src/assets/icons/monitor.svg" width="16" height="16" alt="" />All on your Mac</p>
+            <div class="flow__node" data-flow-item>
+              <span class="flow__icon flow__icon--light"><img src="/src/assets/icons/figma.svg" width="18" height="18" alt="" /></span>
+              <span class="flow__text"><strong>Figma Desktop</strong><span>Brug plugin · your canvas</span></span>
+            </div>
+            <div class="flow__link" data-flow-item><img src="/src/assets/icons/connector.svg" width="6" height="24" alt="" /><span>localhost</span><img src="/src/assets/icons/connector.svg" width="6" height="24" alt="" /></div>
+            <div class="flow__node" data-flow-item>
+              <img class="flow__icon" src="/src/assets/icons/logo.svg" width="36" height="36" alt="" />
+              <span class="flow__text"><strong>Brug helper</strong><span>Runs in the background</span></span>
+            </div>
+            <div class="flow__link" data-flow-item><img src="/src/assets/icons/connector.svg" width="6" height="24" alt="" /><span>your login</span><img src="/src/assets/icons/connector.svg" width="6" height="24" alt="" /></div>
+            <div class="flow__node" data-flow-item>
+              <span class="flow__icon flow__icon--purple"><img src="/src/assets/icons/code.svg" width="18" height="18" alt="" /></span>
+              <span class="flow__text"><strong>Claude Code</strong><span>Signed in with your Pro / Max plan</span></span>
+            </div>
+          </div>
+          <div class="flow__link" data-flow-item><img src="/src/assets/icons/connector.svg" width="6" height="24" alt="" /><span>your plan</span><img src="/src/assets/icons/connector.svg" width="6" height="24" alt="" /></div>
+          <div class="flow__node" data-flow-item>
+            <span class="flow__icon flow__icon--grey"><img src="/src/assets/icons/graph.svg" width="24" height="24" alt="" /></span>
+            <span class="flow__text"><strong>Anthropic</strong><span>Same as using Claude Code directly</span></span>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section cta" id="contact">
-      <div class="container cta__inner" data-anim="fade-up">
-        <h2 class="cta__title">Siap memulai?</h2>
-        <a href="mailto:hello@example.com" class="button button--primary button--large">Hubungi Kami</a>
+    <!-- ========== INSIDE BRUG ========== -->
+    <section class="section inside" id="inside-brug">
+      <div class="container">
+        <header class="section-head section-head--center" data-anim="fade-up">
+          <p class="eyebrow"><img class="eyebrow__icon" src="/src/assets/icons/sparkle.svg" width="20" height="20" alt="" />Inside Brug</p>
+          <h2 class="heading heading--xl">Know your way around.</h2>
+          <p class="section-head__lead">Four things worth knowing before your first prompt.</p>
+        </header>
+        <div class="inside__rows">
+          <article class="feature-row">
+            <div class="feature-row__visual mock mock--inside mock--green" data-anim="fade-up" data-mock="inside-selection" role="img" aria-label="Composer with a Frame 12 chip labelled Your selection"></div>
+            <div class="feature-row__copy" data-anim="fade-up">
+              <p class="eyebrow">01 · Selection</p>
+              <h3 class="heading heading--md">Claude works on what you select.</h3>
+              <p class="feature-row__text">Whatever you select in Figma rides along with your message, shown as a chip above the input. Change the selection to change what Claude looks at.</p>
+            </div>
+          </article>
+          <article class="feature-row feature-row--reverse">
+            <div class="feature-row__visual mock mock--inside mock--purple" data-anim="fade-up" data-mock="inside-live-steps" role="img" aria-label="Chat showing live tool calls get selection and batch"></div>
+            <div class="feature-row__copy" data-anim="fade-up">
+              <p class="eyebrow">02 · Live steps</p>
+              <h3 class="heading heading--md">See every step as it happens.</h3>
+              <p class="feature-row__text">Each Figma action Claude runs, like reading the selection or batching edits, shows up in the chat in real time, followed by a short summary.</p>
+            </div>
+          </article>
+          <article class="feature-row">
+            <div class="feature-row__visual mock mock--inside mock--green" data-anim="fade-up" data-mock="inside-ask" role="img" aria-label="Allow set fills? approval prompt labelled You decide"></div>
+            <div class="feature-row__copy" data-anim="fade-up">
+              <p class="eyebrow">03 · Ask before edits</p>
+              <h3 class="heading heading--md">Nothing changes without your OK.</h3>
+              <p class="feature-row__text">With Ask before edits on, Claude stops before it touches the canvas. Allow it once, for the whole message, or always for that tool.</p>
+            </div>
+          </article>
+          <article class="feature-row feature-row--reverse">
+            <div class="feature-row__visual mock mock--inside mock--purple" data-anim="fade-up" data-mock="inside-history" role="img" aria-label="History panel listing past chats for this file"></div>
+            <div class="feature-row__copy" data-anim="fade-up">
+              <p class="eyebrow">04 · History &amp; model</p>
+              <h3 class="heading heading--md">Pick up right where you left off.</h3>
+              <p class="feature-row__text">Chats are saved per file. Reopen one from History, and switch models from the composer when a task needs more power.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="section faq" id="faq">
+      <div class="container faq__inner">
+        <header class="section-head faq__head" data-anim="fade-up">
+          <p class="eyebrow"><img class="eyebrow__icon" src="/src/assets/icons/sparkle.svg" width="20" height="20" alt="" />FAQ</p>
+          <h2 class="heading heading--xl">Questions, <br />answered.</h2>
+          <p class="section-head__text">Something else? Use Report a bug in the footer the Debug tab has a one-click diagnostic bundle you can attach.</p>
+          <a href="#" class="button button--black">Contact Support</a>
+        </header>
+
+        <div class="accordion" data-accordion>
+          <!-- TODO: jawaban FAQ selain "Is Brug really free?" masih draf, belum ada di desain -->
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" aria-expanded="false">Does it use my Claude usage limits?<span class="accordion__toggle" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel"><p class="accordion__answer">Yes. Brug runs through Claude Code, so prompts count toward your Pro or Max plan, the same as using Claude Code directly.</p></div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" aria-expanded="false">Is my Claude account safe?<span class="accordion__toggle" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel"><p class="accordion__answer">Brug uses the Claude Code login already on your Mac. It never sees, stores or sends your credentials.</p></div>
+          </div>
+          <div class="accordion__item accordion__item--open">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" aria-expanded="true">Is Brug really free?<span class="accordion__toggle" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel"><p class="accordion__answer">Yes. Brug costs nothing. It runs on the Claude Pro or Max plan you already have, through Claude Code.</p></div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" aria-expanded="false">Can Claude break my design?<span class="accordion__toggle" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel"><p class="accordion__answer">“Ask before edits” is on by default, so nothing changes on your canvas until you approve it.</p></div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" aria-expanded="false">Why macOS and Figma Desktop only?<span class="accordion__toggle" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel"><p class="accordion__answer">The plugin talks to a helper running on your own computer, which needs the Figma Desktop app on macOS.</p></div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" aria-expanded="false">Can I use an API key instead?<span class="accordion__toggle" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel"><p class="accordion__answer">Brug is built around the Claude Code login from your Pro or Max plan.</p></div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" aria-expanded="false">Is Brug made by Anthropic or Figma?<span class="accordion__toggle" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel"><p class="accordion__answer">No. Brug is an independent project and is not affiliated with or endorsed by Anthropic or Figma.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FINAL CTA ========== -->
+    <section class="final-cta">
+      <div class="container">
+        <div class="cta-panel" data-anim="fade-up">
+          <img class="glow glow--cta" src="/src/assets/glows/glow-privacy.svg" width="1880" height="1407" alt="" aria-hidden="true" />
+          <img class="cta-panel__logo" src="/src/assets/icons/logo.svg" width="60" height="60" alt="" />
+          <h2 class="heading heading--xl cta-panel__title">Bring Claude into Figma.</h2>
+          <p class="cta-panel__lead">Free, private, and powered by the plan you already have.</p>
+          <a href="#" class="button button--green button--lg">
+            <span class="button__icon button__icon--download" aria-hidden="true"><img class="button__icon-tray" src="/src/assets/icons/download-tray.svg" width="20" height="20" alt="" /><img class="button__icon-arrow" src="/src/assets/icons/download-arrow.svg" width="20" height="20" alt="" /></span>
+            Download for Mac — Free
+          </a>
+          <p class="cta-panel__note">macOS · Figma Desktop · Claude Pro or Max</p>
+        </div>
       </div>
     </section>
   </main>
 
+  <!-- ========== FOOTER ========== -->
   <footer class="footer">
-    <div class="container footer__inner">
-      <p class="footer__copy">&copy; <span data-year></span> Brug. All rights reserved.</p>
+    <img class="glow glow--footer" src="/src/assets/glows/glow-footer.svg" width="1880" height="1407" alt="" aria-hidden="true" />
+    <div class="footer__inner">
+      <div class="footer__main">
+        <div class="footer__brand">
+          <a href="#top" class="logo logo--light" data-scroll-to>
+            <img class="logo__mark" src="/src/assets/icons/logo.svg" width="28" height="28" alt="" />
+            <span class="logo__text">Brug</span>
+          </a>
+          <p class="footer__tagline">Claude in Figma, for Pro &amp; Max users.</p>
+          <form class="subscribe" action="#" data-subscribe>
+            <label class="visually-hidden" for="subscribe-email">Email address</label>
+            <input class="subscribe__input" id="subscribe-email" type="email" placeholder="Enter your email.." required />
+            <button class="subscribe__button" type="submit">Subscribe</button>
+          </form>
+        </div>
+        <nav class="footer__cols" aria-label="Footer">
+          <div class="footer__col">
+            <h3 class="footer__heading">Product</h3>
+            <ul class="footer__list">
+              <li><a href="#how-it-works" class="footer__link" data-scroll-to>How it works</a></li>
+              <li><a href="#install" class="footer__link" data-scroll-to>Install</a></li>
+              <li><a href="#privacy" class="footer__link" data-scroll-to>Privacy</a></li>
+              <li><a href="#inside-brug" class="footer__link" data-scroll-to>Inside Brug</a></li>
+              <li><a href="#faq" class="footer__link" data-scroll-to>FAQ</a></li>
+              <li><a href="#install" class="footer__link" data-scroll-to>Get started</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__heading">Project</h3>
+            <ul class="footer__list">
+              <li><a href="#" class="footer__link">About</a></li>
+              <li><a href="#" class="footer__link">Roadmap</a></li>
+              <li><a href="#" class="footer__link">Changelog</a></li>
+              <li><a href="#" class="footer__link">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__heading">Resources</h3>
+            <ul class="footer__list">
+              <li><a href="#" class="footer__link">Quick start</a></li>
+              <li><a href="#" class="footer__link">Prompt tips</a></li>
+              <li><a href="#" class="footer__link">Help center</a></li>
+              <li><a href="#" class="footer__link">Report a bug</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__heading">Legal</h3>
+            <ul class="footer__list">
+              <li><a href="#" class="footer__link">Privacy Policy</a></li>
+              <li><a href="#" class="footer__link">Terms of Use</a></li>
+              <li><a href="#" class="footer__link">Data handling</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer__top">
+        <p>Claude in Figma, for Pro &amp; Max users.</p>
+        <ul class="footer__inline">
+          <li><a href="#" class="footer__muted-link">Changelog</a></li>
+          <li><a href="#" class="footer__muted-link">Report a bug</a></li>
+          <li><a href="#" class="footer__muted-link">Privacy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__legal">© <span data-year>2026</span> Brug · v1.0.0. Brug is an independent project and is not affiliated with or endorsed by Anthropic or Figma. Claude is a trademark of Anthropic, PBC. Figma is a trademark of Figma, Inc.</p>
+        <div class="social">
+          <span class="social__label">Follow our social:</span>
+          <ul class="social__list">
+            <li><a href="#" class="social__link" aria-label="Facebook"><img src="/src/assets/icons/facebook.svg" width="22" height="22" alt="" /></a></li>
+            <li><a href="#" class="social__link" aria-label="Instagram"><img src="/src/assets/icons/instagram.svg" width="22" height="22" alt="" /></a></li>
+            <li><a href="#" class="social__link" aria-label="YouTube"><img src="/src/assets/icons/youtube.svg" width="22" height="15" alt="" /></a></li>
+            <li><a href="#" class="social__link" aria-label="TikTok"><img src="/src/assets/icons/tiktok.svg" width="22" height="22" alt="" /></a></li>
+            <li><a href="#" class="social__link" aria-label="X"><img src="/src/assets/icons/x.svg" width="22" height="22" alt="" /></a></li>
+          </ul>
+        </div>
+      </div>
     </div>
   </footer>
 

@@ -7,14 +7,31 @@
 @import './layout/container.css';
 @import './layout/section.css';
 
-/* Components (BEM blocks) */
+/* Shared components */
 @import './components/button.css';
-@import './components/header.css';
+@import './components/logo.css';
+@import './components/eyebrow.css';
+@import './components/heading.css';
+@import './components/section-head.css';
+@import './components/badge.css';
+@import './components/chip.css';
+@import './components/glow.css';
+@import './components/split.css';
+
+/* Sections */
 @import './components/nav.css';
 @import './components/hero.css';
-@import './components/card.css';
-@import './components/features.css';
-@import './components/slider.css';
-@import './components/cta.css';
+@import './components/mock.css';
+@import './components/figma-mock.css';
+@import './components/panel.css';
+@import './components/step-card.css';
+@import './components/timeline.css';
+@import './components/notice.css';
+@import './components/privacy.css';
+@import './components/flow.css';
+@import './components/feature-row.css';
+@import './components/faq.css';
+@import './components/accordion.css';
+@import './components/cta-panel.css';
 @import './components/footer.css';
-@import './components/split.css';
+@import './components/gradient-border.css';

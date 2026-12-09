@@ -1,0 +1,48 @@
+/*
+ * Border gradien melingkar (teknik 8 lapis background: 4 sudut radial + 4 sisi linear).
+ * Warna & radius mengikuti token Figma; ubah lewat custom property per kartu.
+ */
+.step-card,
+.install-step,
+.mock--inside {
+  --gb-r: var(--radius-lg);            /* radius kartu di Figma: 24px */
+  --gb-w: 1px;                         /* Figma: border 1px #000 */
+  --gb-1: #000;                        /* kiri atas */
+  --gb-2: var(--color-line-soft);      /* kanan atas – #E8E8E2 50% */
+  --gb-3: #000;                        /* kanan bawah */
+  --gb-4: var(--color-line-soft);      /* kiri bawah – #E8E8E2 50% */
+  --gb-fade: 50%;                      /* jarak dari sudut hitam sampai jadi transparan penuh */
+  --gb-in: calc(var(--gb-r) - var(--gb-w));
+  position: relative;
+  border: 0;
+  border-radius: var(--gb-r);
+}
+/* Border digambar di lapisan atas, jadi background kartu (warna/gradien) tetap utuh. */
+:is(.step-card, .install-step, .mock--inside)::after {
+  content: ''; position: absolute; inset: 0; z-index: 3; pointer-events: none;
+  border-radius: inherit;
+  background-image:
+    radial-gradient(circle at 100% 100%, transparent var(--gb-in), var(--gb-1) var(--gb-in), var(--gb-1) var(--gb-r), transparent var(--gb-r)),
+    linear-gradient(to right, var(--gb-1), var(--gb-2) var(--gb-fade)),
+    radial-gradient(circle at 0% 100%, transparent var(--gb-in), var(--gb-2) var(--gb-in), var(--gb-2) var(--gb-r), transparent var(--gb-r)),
+    linear-gradient(to top, var(--gb-3), var(--gb-2) var(--gb-fade)),
+    radial-gradient(circle at 0% 0%, transparent var(--gb-in), var(--gb-3) var(--gb-in), var(--gb-3) var(--gb-r), transparent var(--gb-r)),
+    linear-gradient(to left, var(--gb-3), var(--gb-4) var(--gb-fade)),
+    radial-gradient(circle at 100% 0%, transparent var(--gb-in), var(--gb-4) var(--gb-in), var(--gb-4) var(--gb-r), transparent var(--gb-r)),
+    linear-gradient(to bottom, var(--gb-1), var(--gb-4) var(--gb-fade));
+  background-size:
+    var(--gb-r) var(--gb-r), calc(100% - 2 * var(--gb-r)) var(--gb-w),
+    var(--gb-r) var(--gb-r), var(--gb-w) calc(100% - 2 * var(--gb-r));
+  background-position: top left, top center, top right, center right, bottom right, bottom center, bottom left, center left;
+  background-repeat: no-repeat;
+}
+
+/* Default border polos #E8E8E2 50%. How it works: gradien saat hover. */
+.step-card,
+.install-step { box-shadow: inset 0 0 0 var(--gb-w) var(--color-line-soft); }
+.step-card::after,
+.install-step::after { opacity: 0; transition: opacity 0.4s var(--ease); }
+/* Install: border gradien hanya di langkah yang sedang aktif */
+.install-step.is-active::after { opacity: 1; }
+.step-card:hover::after,
+.step-card:focus-within::after { opacity: 1; }

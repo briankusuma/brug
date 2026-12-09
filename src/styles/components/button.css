@@ -1,10 +1,32 @@
 .button {
-  display: inline-flex; align-items: center; justify-content: center;
-  padding: 0.75rem 1.5rem; border-radius: 999px; font-weight: 500;
-  border: 1px solid transparent; transition: transform 0.3s var(--ease), background 0.3s;
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  padding: 16px 26px; border-radius: var(--radius-pill);
+  font-weight: 600; line-height: 1.55; white-space: nowrap;
+  transition: box-shadow 0.3s var(--ease), opacity 0.2s;
 }
-.button:hover { transform: translateY(-2px); }
-.button--primary { background: var(--color-primary); color: #000; }
-.button--ghost { border-color: var(--color-border); }
-.button--ghost:hover { background: var(--color-surface); }
-.button--large { padding: 1rem 2.25rem; font-size: 1.125rem; }
+.button:focus-visible { outline: 2px solid var(--color-green); outline-offset: 3px; }
+.button__icon { width: 20px; height: 20px; flex-shrink: 0; }
+
+.button--sm { gap: 8px; padding: 10px 18px; }
+.button--lg { padding: 16px 26px; }
+.button--dark { background: var(--color-ink); color: #fff; }
+.button--green { background: var(--gradient-green); color: #fff; font-weight: 700; }
+.button--black {
+  background: var(--color-black); color: #fff;
+  padding: 18px 32px; font-size: 14px; font-weight: 700; line-height: 20px; letter-spacing: -0.28px;
+}
+
+/* Ikon download: saat hover hanya panah yang bergerak turun (seperti mengunduh), berulang. */
+.button__icon--download { position: relative; display: block; }
+.button__icon--download img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.button:hover .button__icon-arrow,
+.button:focus-visible .button__icon-arrow { animation: download-arrow 1s var(--ease) infinite; }
+@keyframes download-arrow {
+  0%   { transform: translateY(0); opacity: 1; }
+  45%  { transform: translateY(7px); opacity: 0; }
+  46%  { transform: translateY(-9px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .button:hover .button__icon-arrow, .button:focus-visible .button__icon-arrow { animation: none; }
+}

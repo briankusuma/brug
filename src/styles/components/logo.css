@@ -1,0 +1,4 @@
+.logo { display: inline-flex; align-items: center; gap: 10px; }
+.logo__mark { width: 28px; height: 28px; border-radius: var(--radius-sm); }
+.logo__text { font-size: 20px; font-weight: 800; line-height: 1.55; color: var(--color-ink); }
+.logo--light .logo__text { color: var(--color-dark-ink); }

@@ -1,0 +1,63 @@
+/*
+ * Kerangka mockup. --w = lebar frame Figma (px, tanpa satuan).
+ * --u = 1px desain yang ikut menyusut bersama lebar kartu (container query).
+ */
+.mock {
+  --u: calc(100cqw / var(--w));
+  /* warna UI panel Brug (token color/* di Figma) */
+  --fg: rgba(0, 0, 0, 0.9); --dim: rgba(0, 0, 0, 0.5); --faint: rgba(0, 0, 0, 0.3);
+  --raised: #f5f5f5; --line: #e6e6e6; --brand: #0d99ff;
+
+  position: relative; overflow: hidden; width: 100%;
+  container-type: inline-size;
+  user-select: none; pointer-events: none;
+}
+.mock--how { --w: 358; aspect-ratio: 358 / 260; border-radius: 16px; }
+.mock--inside { --w: 600; aspect-ratio: 600 / 440; border-radius: 24px; }
+/* Visual Inside Brug menerima hover: kursor mockup menggantikan kursor asli */
+.mock--inside { pointer-events: auto; cursor: none; }
+.mock--inside * { pointer-events: none; }
+.mock--inside .mock__cursor, .mock--inside .mock__callout { z-index: 2; will-change: transform; }
+.mock--green { background: linear-gradient(180deg, #eef5d6, #e9f7ba); }
+.mock--purple { background: linear-gradient(180deg, #f2ecfe, #e6dcfa); }
+
+/* Skala teks panel per mockup (font dasar Figma) */
+.mock--select { --fs: 8.605; }
+.mock--build { --fs: 9; }
+.mock--control { --fs: 10; }
+
+.mock__place {
+  position: absolute;
+  left: calc(var(--x) * var(--u)); top: calc(var(--y) * var(--u));
+  font-size: calc(var(--fs) * var(--u));
+}
+.mock__messages-card {
+  color: var(--fg);
+  width: 38em; height: 35.9em;
+  display: flex; flex-direction: column; gap: 0.8em; padding: 0.8em 1.2em; overflow: hidden;
+  background: #fff; border-radius: 1.111em; box-shadow: 0 1.111em 3.333em rgba(0, 0, 0, 0.12);
+}
+
+/* Panel yang dipotong di Inside Brug */
+.mock__crop {
+  position: absolute; overflow: hidden;
+  left: calc(52 * var(--u)); top: calc(var(--y) * var(--u));
+  width: calc(494 * var(--u)); height: calc(var(--h) * var(--u));
+  font-size: calc(13 * var(--u));
+  background: #fff; border: 0.1em solid rgba(0, 0, 0, 0.06); border-radius: 1.2em;
+  box-shadow: 0 1.6em 4em rgba(0, 0, 0, 0.1);
+}
+.mock__crop-panel { position: absolute; left: -0.1em; top: calc(var(--panel-top) * 1em); }
+
+/* Kursor + label */
+.mock__cursor {
+  position: absolute; max-width: none;
+  left: calc((var(--x) - 4.667) * var(--u)); top: calc((var(--y) - 1.667) * var(--u));
+  width: calc(41.333 * var(--u)); height: auto;
+}
+.mock__callout {
+  position: absolute; left: calc(var(--x) * var(--u)); top: calc(var(--y) * var(--u));
+  font-size: calc(14 * var(--u)); font-weight: 600; line-height: normal; white-space: nowrap; color: #fff;
+  padding: 0.571em 1em 0.643em; border-radius: 999px;
+  background: #141414; box-shadow: 0 0.429em 1.143em rgba(0, 0, 0, 0.18);
+}
