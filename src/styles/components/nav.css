@@ -1,0 +1,5 @@
+.nav { display: none; }
+.nav__list { display: flex; gap: var(--space-md); }
+.nav__link { color: var(--color-muted); transition: color 0.2s; }
+.nav__link:hover { color: var(--color-text); }
+@media (min-width: 768px) { .nav { display: block; } }

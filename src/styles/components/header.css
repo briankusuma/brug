@@ -1,0 +1,7 @@
+.header {
+  position: fixed; inset: 0 0 auto; z-index: 100; height: var(--header-h);
+  transition: background 0.3s, backdrop-filter 0.3s;
+}
+.header--scrolled { background: rgba(14, 14, 14, 0.7); backdrop-filter: blur(12px); }
+.header__inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); }
+.header__logo { font-weight: 700; font-size: 1.25rem; }
